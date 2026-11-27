@@ -1,13 +1,10 @@
 # Joaquín Parisi
 
-Founder building **ORBI**, the intelligence layer that turns an SME's data into profit.
-
-Almost every SME runs through its owner, and what the business knows is scattered across the owner's tools and head. With only the owner's permission, ORBI investigates what the business already left behind, organizes it as it is, and shows the owner what they could not see. The owner decides, and hands off the rest at their own pace.
+building **ORBI**, the intelligence layer that turns an SME's data into profit.
 
 ### Now
 - **ORBI**: building the MVP with a founding team of four. Pre-seed, Santiago.
 - **EficiencIA**: co-founder. Custom systems for Latin American SMEs.
-- **Freelance web development** for small businesses.
 - **Business & Technology Engineering** at Universidad Adolfo Ibáñez.
 
 ### Before
